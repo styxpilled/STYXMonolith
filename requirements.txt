@@ -1,0 +1,2 @@
+fontmake[pathops]>=3.9
+fonttools[woff]>=4.55

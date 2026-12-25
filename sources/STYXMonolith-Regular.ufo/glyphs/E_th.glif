@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Eth" format="2">
+  <advance width="737"/>
+  <unicode hex="00D0"/>
+  <unicode hex="00F0"/>
+  <outline>
+    <contour>
+      <point x="718" y="405" type="curve"/>
+      <point x="20" y="405" type="line"/>
+      <point x="20" y="285" type="line"/>
+      <point x="110" y="285" type="line"/>
+      <point x="110" y="0" type="line"/>
+      <point x="372" y="0" type="line" smooth="yes"/>
+      <point x="565" y="0"/>
+      <point x="722" y="157"/>
+      <point x="722" y="350" type="curve" smooth="yes"/>
+      <point x="722" y="369"/>
+      <point x="721" y="387"/>
+    </contour>
+    <contour>
+      <point x="462" y="688" type="line"/>
+      <point x="433" y="696"/>
+      <point x="403" y="700"/>
+      <point x="372" y="700" type="curve" smooth="yes"/>
+      <point x="110" y="700" type="line"/>
+      <point x="110" y="437" type="line"/>
+      <point x="462" y="437" type="line"/>
+    </contour>
+    <contour>
+      <point x="494" y="437" type="line"/>
+      <point x="711" y="437" type="line"/>
+      <point x="683" y="548"/>
+      <point x="601" y="639"/>
+      <point x="494" y="678" type="curve"/>
+    </contour>
+  </outline>
+</glyph>
